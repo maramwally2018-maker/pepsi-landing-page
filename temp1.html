@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pepsi landing page</title>
+  <link rel="stylesheet" href="./temp1.css">
+  <!-- font-awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+    overflow-x: hidden;
+}
+.container{
+    margin: 0 7rem;
+    height: 100%;
+
+}
+
+#home{
+    height :100vh;
+    background-color: #0162be;
+    color:#fff;
+}
+nav .logo{
+    width: 50px;
+    margin-top: 6px;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    
+}
+nav ul a{
+   padding: 20px;
+   color: #fff;
+
+}
+#home .content{
+    display: flex;
+     justify-content: space-between;
+    align-items: center;
+    height: 70%;
+}
+.content .can{
+    width: 220px;
+    animation: animation1 1s ease-out;
+}
+#home .content .content-text h1{
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+#home .content .content-text h1 span{
+  font-size: 70px;
+}
+#home .content .content-text p{
+  font-weight: 300;
+  margin-bottom: 30px;
+  line-height: 1.4;
+  width: 60%;
+}
+
+#home .content .content-text .ptn{
+    font-size: 14px ;
+    padding: 10px 15px;
+    background-color: #fff;
+    border-radius: 30px;
+    color: black;
+}
+#home .content .content-text .ptn:hover{
+    color:#fff;
+    background-color: transparent;
+    border: 1px solid #fff ;
+    cursor: pointer;
+
+}
+#home .content .social{
+    margin-left: 3rem;
+    animation:  animation1 1s ease-out;
+}
+#home .content .social i{
+color:#fff;
+font-size: 25px;
+margin: 10px , 0px;
+}
+.pepsi-types{
+    width:120px;
+    margin: auto;
+    display: block;
+    animation: animation2 1s ease-out;
+
+}
+@keyframes animation1{
+    0%{
+        transform: translateX(500px);
+    }
+    100%{
+         transform: translateX(0);
+    }
+}
+@keyframes animation2{
+    0%{
+        transform: translateY(200px);
+    }
+    100%{
+         transform: translateY(0);
+    }
+}
+/* Mobile */
+@media (max-width: 600px) {
+  nav {
+    display: block;
+  }
+
+  nav .logo {
+    display: block;
+    margin: 0 auto 15px;
+  }
+
+  nav ul {
+    justify-content: center;
+  }
+
+  nav ul a {
+    font-size: 12px;
+  }
+}
+/* Tablet */
+@media (max-width: 900px) {
+  .container {
+    margin: 0 1rem;
+  }
+
+  nav ul a {
+    padding: 10px;
+  }
+
+  #header .content {
+    flex-direction: column;
+    padding: 2rem 0 0;
+    text-align: center;
+  }
+
+  #header .content img {
+    width: 100px;
+    margin-bottom: 10px;
+  }
+
+ 
+  #header .content .content-text p {
+    width: 100%;
+  }
+
+  #header .content .content-text {
+    margin-bottom: 2rem;
+  }
+
+  .social {
+    margin-left: 0;
+  }
+
+  .gallery {
+    margin-top: 15px;
+  }
+}</style>
+</head>
+
+<body>
+  <div id="home">
+    <div class="container">
+      <nav>
+        <img class="logo" src="pepsi_logo.png" alt="logo">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">products</a></li>
+          <li><a href="#"> What's new</a></li>
+          <li><a href="#">News letter</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="content">
+        <div class="content-text">
+          <h1>That is What <br><span>I LIKE</span></h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore cumque, laboriosam blanditiis
+            consectetur non dolore pariatur autem quas ad incidunt quia atque quos velit, harum alias voluptatibus porro
+            eligendi. Repudiandae?</p>
+          <a class="ptn" href="#">view all products</a>
+
+        </div>
+         <img class="can" src="pepsi_can.png" alt="can">
+      <div class="social">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      </div>
+      <img class="pepsi-types" src="three_pepsi.png" alt="3pepsi">
+      
+      
+
+    </div>
+  </div>
+
+</body>
+
+</html>
